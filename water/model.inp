@@ -1,0 +1,199 @@
+[TITLE]
+
+[JUNCTIONS]
+;ID                      Elevation       Demand Pattern                 
+ N00                          1541.22  0.052160493827 RES                        ;
+ N01                          1539.61   0.10432098765 RES                        ;
+ N02                          1539.04   0.10432098765 RES                        ;
+ N03                          1539.11   0.10432098765 RES                        ;
+ N04                          1540.23   0.10432098765 RES                        ;
+ N05                          1539.15  0.052160493827 RES                        ;
+ N10                          1535.66   0.10432098765 RES                        ;
+ N11                          1535.25   0.20864197531 RES                        ;
+ N12                          1534.51   0.15648148148 RES                        ;
+ N13                          1535.45   0.15648148148 RES                        ;
+ N14                          1534.39   0.20864197531 RES                        ;
+ N15                             1535   0.10432098765 RES                        ;
+ N20                          1530.83   0.10432098765 RES                        ;
+ N21                          1531.13   0.20864197531 RES                        ;
+ N22                          1530.98   0.15648148148 RES                        ;
+ N23                           1530.3   0.15648148148 RES                        ;
+ N24                          1528.79   0.20864197531 RES                        ;
+ N25                          1529.89   0.10432098765 RES                        ;
+ N30                           1526.5  0.052160493827 RES                        ;
+ N31                          1526.06   0.10432098765 RES                        ;
+ N32                           1525.9   0.10432098765 RES                        ;
+ N33                           1525.4   0.10432098765 RES                        ;
+ N34                          1525.36   0.10432098765 RES                        ;
+ N35                          1524.87  0.052160493827 RES                        ;
+
+[RESERVOIRS]
+;ID                                   Head                  Pattern
+ R-1                             1570                            ;
+
+[TANKS]
+;ID                              Elevation           Init Level            Min Level            Max Level             Diameter           Min Volume Volume Curve         Overflow            
+
+[PIPES]
+;ID                   Node1                Node2                              Length             Diameter            Roughness           Minor Loss               Status
+ P-K1-0               N00                  N10                              110            80.5             150               0                 Open   ;
+ P-C1-0               N00                  N01                               52            80.5             150               0                 Open   ;
+ P-K2-0               N01                  N11                              110            80.5             150               0                 Open   ;
+ P-C1-1               N01                  N02                               52            80.5             150               0                 Open   ;
+ P-K3-0               N02                  N12                              110            80.5             150               0                 Open   ;
+ P-C1-2               N02                  N03                               52            80.5             150               0                 Open   ;
+ P-K4-0               N03                  N13                              110            80.5             150               0                 Open   ;
+ P-C1-3               N03                  N04                               52            80.5             150               0                 Open   ;
+ P-K5-0               N04                  N14                              110            80.5             150               0                 Open   ;
+ P-C1-4               N04                  N05                               52            80.5             150               0                 Open   ;
+ P-K6-0               N05                  N15                              110            80.5             150               0                 Open   ;
+ P-K1-1               N10                  N20                              110            80.5             150               0                 Open   ;
+ P-C2-0               N10                  N11                               52            80.5             150               0                 Open   ;
+ P-K2-1               N11                  N21                              110            80.5             150               0                 Open   ;
+ P-C2-1               N11                  N12                               52            80.5             150               0                 Open   ;
+ P-K3-1               N12                  N22                              110            80.5             150               0                 Open   ;
+ P-C2-2               N12                  N13                               52            80.5             150               0                 Open   ;
+ P-K4-1               N13                  N23                              110            80.5             150               0                 Open   ;
+ P-C2-3               N13                  N14                               52            80.5             150               0                 Open   ;
+ P-K5-1               N14                  N24                              110            80.5             150               0                 Open   ;
+ P-C2-4               N14                  N15                               52            80.5             150               0                 Open   ;
+ P-K6-1               N15                  N25                              110            80.5             150               0                 Open   ;
+ P-K1-2               N20                  N30                              110            80.5             150               0                 Open   ;
+ P-C3-0               N20                  N21                               52            80.5             150               0                 Open   ;
+ P-K2-2               N21                  N31                              110            80.5             150               0                 Open   ;
+ P-C3-1               N21                  N22                               52            80.5             150               0                 Open   ;
+ P-K3-2               N22                  N32                              110            80.5             150               0                 Open   ;
+ P-C3-2               N22                  N23                               52            80.5             150               0                 Open   ;
+ P-K4-2               N23                  N33                              110            80.5             150               0                 Open   ;
+ P-C3-3               N23                  N24                               52            80.5             150               0                 Open   ;
+ P-K5-2               N24                  N34                              110            80.5             150               0                 Open   ;
+ P-C3-4               N24                  N25                               52            80.5             150               0                 Open   ;
+ P-K6-2               N25                  N35                              110            80.5             150               0                 Open   ;
+ P-C4-0               N30                  N31                               52            80.5             150               0                 Open   ;
+ P-C4-1               N31                  N32                               52            80.5             150               0                 Open   ;
+ P-C4-2               N32                  N33                               52            80.5             150               0                 Open   ;
+ P-C4-3               N33                  N34                               52            80.5             150               0                 Open   ;
+ P-C4-4               N34                  N35                               52            80.5             150               0                 Open   ;
+ P-SUP                R-1                  N02                               60            80.5             150               0                 Open   ;
+
+[PUMPS]
+;ID                   Node1                Node2                Properties          
+
+[VALVES]
+;ID                   Node1                Node2                            Diameter Type              Setting           Minor Loss
+
+[TAGS]
+;type      name       tag       
+
+[DEMANDS]
+;ID        Demand     Pattern   
+
+[STATUS]
+;ID        Setting   
+
+[PATTERNS]
+;ID        Multipliers
+
+RES 0.498936 0.451064 0.431915 0.431915 0.498936 0.786170
+RES 1.312766 1.600000 1.456383 1.217021 1.121277 1.169149
+RES 1.312766 1.264894 1.073404 0.977660 0.977660 1.121277
+RES 1.360638 1.408511 1.217021 0.977660 0.738298 0.594681
+
+[CURVES]
+;ID         X-Value      Y-Value     
+
+[CONTROLS]
+
+[RULES]
+
+[ENERGY]
+GLOBAL PRICE           0.0000
+
+[EMITTERS]
+;ID        Flow coefficient
+
+[QUALITY]
+
+[SOURCES]
+;Node      Type       Quality    Pattern   
+
+[REACTIONS]
+;Type           Pipe/Tank               Coefficient
+
+ ORDER BULK 1
+ ORDER TANK 1
+ ORDER WALL 1
+ GLOBAL BULK 0.0000    
+ GLOBAL WALL 0.0000    
+
+[MIXING]
+;Tank ID             Model Fraction
+
+[TIMES]
+DURATION             24:00:00
+HYDRAULIC TIMESTEP   01:00:00
+QUALITY TIMESTEP     00:06:00
+PATTERN TIMESTEP     01:00:00
+PATTERN START        00:00:00
+REPORT TIMESTEP      01:00:00
+REPORT START         00:00:00
+START CLOCKTIME      00:00:00 AM
+RULE TIMESTEP        00:06:00
+STATISTIC            NONE      
+
+[REPORT]
+
+[OPTIONS]
+UNITS                LPS                 
+HEADLOSS             H-W                 
+SPECIFIC GRAVITY     1
+VISCOSITY            1
+TRIALS               200
+ACCURACY             0.001
+CHECKFREQ            2
+MAXCHECK             10
+UNBALANCED           STOP                
+PATTERN              1                   
+DEMAND MULTIPLIER    1
+EMITTER EXPONENT     0.5
+QUALITY              NONE                
+DIFFUSIVITY          1
+TOLERANCE            0.01
+
+[COORDINATES]
+;Node      X-Coord    Y-Coord   
+N00           4844962.443000000    2037891.795000000
+N01           4844939.485000000    2037845.138000000
+N02           4844916.527000000    2037798.480000000
+N03           4844893.568000000    2037751.823000000
+N04           4844870.610000000    2037705.165000000
+N05           4844847.652000000    2037658.508000000
+N10           4844863.745000000    2037940.361000000
+N11           4844840.787000000    2037893.703000000
+N12           4844817.828000000    2037847.046000000
+N13           4844794.870000000    2037800.388000000
+N14           4844771.912000000    2037753.731000000
+N15           4844748.953000000    2037707.074000000
+N20           4844765.047000000    2037988.926000000
+N21           4844742.088000000    2037942.269000000
+N22           4844719.130000000    2037895.612000000
+N23           4844696.172000000    2037848.954000000
+N24           4844673.213000000    2037802.297000000
+N25           4844650.255000000    2037755.639000000
+N30           4844666.348000000    2038037.492000000
+N31           4844643.390000000    2037990.835000000
+N32           4844620.432000000    2037944.177000000
+N33           4844597.473000000    2037897.520000000
+N34           4844574.515000000    2037850.862000000
+N35           4844551.557000000    2037804.205000000
+R-1           4844970.362486811    2037771.989617600
+
+[VERTICES]
+;Link      X-Coord    Y-Coord   
+
+[LABELS]
+
+[BACKDROP]
+UNITS    NONE
+
+[END]

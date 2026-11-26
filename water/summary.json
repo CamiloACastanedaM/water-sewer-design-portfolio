@@ -1,0 +1,20 @@
+{
+ "population": 1120.0,
+ "dbruta_L_hab_d": 173.3,
+ "Qmd_Ls": 2.247,
+ "QMD_Ls": 2.921,
+ "QMH_Ls": 4.674,
+ "peak_hour": 7,
+ "HGL_m": 1570.0,
+ "p_static_max_m": 45.13,
+ "p_dynamic_min_peak_m": 28.08,
+ "p_min_fire_m": 26.04,
+ "pipe_length_by_size_m": {
+  "3 in (75 mm)": 3080.0
+ },
+ "checks": {
+  "static<=50": true,
+  "peak>=10": true,
+  "fire>=10": true
+ }
+}

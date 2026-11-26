@@ -1,0 +1,265 @@
+
+  EPA STORM WATER MANAGEMENT MODEL - VERSION 5.2 (Build 5.2.4)
+  PYSWMM TOOLKIT API - VERSION v1.0 (2026-02-26)
+  ------------------------------------------------------------
+
+  Fictitious subdivision near Fusagasuga - sanitary sewer (design flows, steady) 
+  
+  ****************
+  Analysis Options
+  ****************
+  Flow Units ............... LPS
+  Process Models:
+    Rainfall/Runoff ........ NO
+    RDII ................... NO
+    Snowmelt ............... NO
+    Groundwater ............ NO
+    Flow Routing ........... YES
+    Ponding Allowed ........ NO
+    Water Quality .......... NO
+  Flow Routing Method ...... DYNWAVE
+  Surcharge Method ......... EXTRAN
+  Starting Date ............ 01/01/2026 00:00:00
+  Ending Date .............. 01/01/2026 06:00:00
+  Antecedent Dry Days ...... 0.0
+  Report Time Step ......... 00:05:00
+  Routing Time Step ........ 2.00 sec
+  Variable Time Step ....... YES
+  Maximum Trials ........... 8
+  Number of Threads ........ 1
+  Head Tolerance ........... 0.001524 m
+  
+  
+  **************************        Volume        Volume
+  Flow Routing Continuity        hectare-m      10^6 ltr
+  **************************     ---------     ---------
+  Dry Weather Inflow .......         0.020         0.199
+  Wet Weather Inflow .......         0.000         0.000
+  Groundwater Inflow .......         0.000         0.000
+  RDII Inflow ..............         0.000         0.000
+  External Inflow ..........         0.000         0.000
+  External Outflow .........         0.019         0.194
+  Flooding Loss ............         0.000         0.000
+  Evaporation Loss .........         0.000         0.000
+  Exfiltration Loss ........         0.000         0.000
+  Initial Stored Volume ....         0.000         0.000
+  Final Stored Volume ......         0.001         0.005
+  Continuity Error (%) .....        -0.120
+  
+  
+  ***************************
+  Time-Step Critical Elements
+  ***************************
+  None
+  
+  
+  ********************************
+  Highest Flow Instability Indexes
+  ********************************
+  All links are stable.
+  
+  
+  *********************************
+  Most Frequent Nonconverging Nodes
+  *********************************
+  Convergence obtained at all time steps.
+  
+  
+  *************************
+  Routing Time Step Summary
+  *************************
+  Minimum Time Step           :     1.50 sec
+  Average Time Step           :     2.00 sec
+  Maximum Time Step           :     2.00 sec
+  % of Time in Steady State   :     0.00
+  Average Iterations per Step :     2.00
+  % of Steps Not Converging   :     0.00
+  Time Step Frequencies       :
+      2.000 -  1.516 sec      :    99.99 %
+      1.516 -  1.149 sec      :     0.01 %
+      1.149 -  0.871 sec      :     0.00 %
+      0.871 -  0.660 sec      :     0.00 %
+      0.660 -  0.500 sec      :     0.00 %
+  
+  
+  ******************
+  Node Depth Summary
+  ******************
+  
+  ---------------------------------------------------------------------------------
+                                 Average  Maximum  Maximum  Time of Max    Reported
+                                   Depth    Depth      HGL   Occurrence   Max Depth
+  Node                 Type       Meters   Meters   Meters  days hr:min      Meters
+  ---------------------------------------------------------------------------------
+  N00                  JUNCTION     0.02     0.02  1539.84     0  00:28        0.02
+  N10                  JUNCTION     0.02     0.02  1534.26     0  00:32        0.02
+  N20                  JUNCTION     0.02     0.02  1529.43     0  03:10        0.02
+  N30                  JUNCTION     0.03     0.03  1525.11     0  03:32        0.03
+  N01                  JUNCTION     0.02     0.02  1538.23     0  00:30        0.02
+  N11                  JUNCTION     0.02     0.02  1533.85     0  00:46        0.02
+  N21                  JUNCTION     0.02     0.02  1529.73     0  05:59        0.02
+  N31                  JUNCTION     0.05     0.05  1524.69     0  00:52        0.05
+  N02                  JUNCTION     0.02     0.02  1537.66     0  00:42        0.02
+  N12                  JUNCTION     0.02     0.02  1533.11     0  01:14        0.02
+  N22                  JUNCTION     0.02     0.02  1529.58     0  03:48        0.02
+  N32                  JUNCTION     0.05     0.05  1524.45     0  04:57        0.05
+  N03                  JUNCTION     0.02     0.02  1537.73     0  00:43        0.02
+  N13                  JUNCTION     0.02     0.02  1534.05     0  02:38        0.02
+  N23                  JUNCTION     0.02     0.02  1528.90     0  04:13        0.02
+  N33                  JUNCTION     0.07     0.08  1524.06     0  05:01        0.08
+  N04                  JUNCTION     0.02     0.02  1538.85     0  00:35        0.02
+  N14                  JUNCTION     0.02     0.02  1532.99     0  00:38        0.02
+  N24                  JUNCTION     0.02     0.02  1527.39     0  04:50        0.02
+  N34                  JUNCTION     0.07     0.07  1523.88     0  05:47        0.07
+  N05                  JUNCTION     0.02     0.02  1537.77     0  00:34        0.02
+  N15                  JUNCTION     0.02     0.02  1533.60     0  04:38        0.02
+  N25                  JUNCTION     0.02     0.02  1528.49     0  04:42        0.02
+  N35                  JUNCTION     0.04     0.04  1523.49     0  04:02        0.04
+  OUT-1                OUTFALL      0.04     0.04  1521.72     0  02:56        0.04
+  
+  
+  *******************
+  Node Inflow Summary
+  *******************
+  
+  -------------------------------------------------------------------------------------------------
+                                  Maximum  Maximum                  Lateral       Total        Flow
+                                  Lateral    Total  Time of Max      Inflow      Inflow     Balance
+                                   Inflow   Inflow   Occurrence      Volume      Volume       Error
+  Node                 Type           LPS      LPS  days hr:min    10^6 ltr    10^6 ltr     Percent
+  -------------------------------------------------------------------------------------------------
+  N00                  JUNCTION      1.50     1.50     0  00:00      0.0324      0.0324       0.438
+  N10                  JUNCTION      0.00     1.50     0  00:28           0      0.0323       0.466
+  N20                  JUNCTION      0.00     1.50     0  02:12           0      0.0321       0.486
+  N30                  JUNCTION      0.00     1.50     0  00:37           0       0.032       0.404
+  N01                  JUNCTION      1.50     1.50     0  00:00      0.0324      0.0324       0.477
+  N11                  JUNCTION      0.00     1.50     0  00:30           0      0.0322       0.492
+  N21                  JUNCTION      0.10     1.60     0  00:43     0.00226      0.0343       0.434
+  N31                  JUNCTION      0.00     3.10     0  05:57           0       0.066       0.478
+  N02                  JUNCTION      1.50     1.50     0  00:00      0.0324      0.0324       0.471
+  N12                  JUNCTION      0.00     1.50     0  00:30           0      0.0322       0.519
+  N22                  JUNCTION      0.00     1.50     0  02:22           0      0.0321       0.461
+  N32                  JUNCTION      0.00     4.60     0  04:17           0      0.0976       0.290
+  N03                  JUNCTION      1.50     1.50     0  00:00      0.0324      0.0324       0.506
+  N13                  JUNCTION      0.00     1.50     0  00:41           0      0.0322       0.456
+  N23                  JUNCTION      0.00     1.50     0  01:54           0      0.0321       0.430
+  N33                  JUNCTION      0.00     6.10     0  00:57           0       0.129       0.605
+  N04                  JUNCTION      1.50     1.50     0  00:00      0.0324      0.0324       0.430
+  N14                  JUNCTION      0.00     1.50     0  00:34           0      0.0323       0.442
+  N24                  JUNCTION      0.10     1.60     0  00:37     0.00226      0.0344       0.517
+  N34                  JUNCTION      0.01     7.72     0  04:28    0.000134       0.163       0.275
+  N05                  JUNCTION      1.50     1.50     0  00:00      0.0324      0.0324       0.485
+  N15                  JUNCTION      0.00     1.50     0  00:37           0      0.0322       0.457
+  N25                  JUNCTION      0.00     1.50     0  04:38           0      0.0321       0.459
+  N35                  JUNCTION      0.00     9.22     0  05:54           0       0.194       0.068
+  OUT-1                OUTFALL       0.00     9.22     0  02:56           0       0.194       0.000
+  
+  
+  **********************
+  Node Surcharge Summary
+  **********************
+  
+  No nodes were surcharged.
+  
+  
+  *********************
+  Node Flooding Summary
+  *********************
+  
+  No nodes were flooded.
+  
+  
+  ***********************
+  Outfall Loading Summary
+  ***********************
+  
+  -----------------------------------------------------------
+                         Flow       Avg       Max       Total
+                         Freq      Flow      Flow      Volume
+  Outfall Node           Pcnt       LPS       LPS    10^6 ltr
+  -----------------------------------------------------------
+  OUT-1                 99.31      9.06      9.22       0.194
+  -----------------------------------------------------------
+  System                99.31      9.06      9.22       0.194
+  
+  
+  ********************
+  Link Flow Summary
+  ********************
+  
+  -----------------------------------------------------------------------------
+                                 Maximum  Time of Max   Maximum    Max/    Max/
+                                  |Flow|   Occurrence   |Veloc|    Full    Full
+  Link                 Type          LPS  days hr:min     m/sec    Flow   Depth
+  -----------------------------------------------------------------------------
+  S-K1-0               CONDUIT      1.50     0  00:28      1.14    0.02    0.10
+  S-K1-1               CONDUIT      1.50     0  02:12      1.08    0.02    0.10
+  S-K1-2               CONDUIT      1.50     0  00:37      1.04    0.02    0.10
+  S-K2-0               CONDUIT      1.50     0  00:30      1.05    0.02    0.10
+  S-K2-1               CONDUIT      1.50     0  00:43      1.02    0.02    0.11
+  S-K2-2               CONDUIT      1.60     0  00:40      1.09    0.02    0.13
+  S-K3-0               CONDUIT      1.50     0  00:30      1.06    0.02    0.10
+  S-K3-1               CONDUIT      1.50     0  02:22      0.97    0.03    0.11
+  S-K3-2               CONDUIT      1.50     0  01:05      1.10    0.02    0.10
+  S-K4-0               CONDUIT      1.50     0  00:41      0.98    0.02    0.11
+  S-K4-1               CONDUIT      1.50     0  01:54      1.11    0.02    0.10
+  S-K4-2               CONDUIT      1.50     0  00:57      1.01    0.02    0.20
+  S-K5-0               CONDUIT      1.50     0  00:34      1.16    0.02    0.10
+  S-K5-1               CONDUIT      1.50     0  00:37      1.14    0.02    0.10
+  S-K5-2               CONDUIT      1.60     0  01:21      0.98    0.03    0.11
+  S-K6-0               CONDUIT      1.50     0  00:37      1.03    0.02    0.11
+  S-K6-1               CONDUIT      1.50     0  04:38      1.11    0.02    0.10
+  S-K6-2               CONDUIT      1.50     0  04:38      1.09    0.02    0.12
+  S-C4-0               CONDUIT      1.50     0  03:39      0.60    0.05    0.15
+  S-C4-1               CONDUIT      3.10     0  04:34      0.59    0.14    0.26
+  S-C4-2               CONDUIT      4.60     0  00:45      0.80    0.16    0.29
+  S-C4-3               CONDUIT      6.10     0  03:55      0.65    0.35    0.39
+  S-C4-4               CONDUIT      7.72     0  01:02      0.89    0.29    0.37
+  S-OUT                CONDUIT      9.22     0  02:56      1.86    0.13    0.25
+  
+  
+  ***************************
+  Flow Classification Summary
+  ***************************
+  
+  -------------------------------------------------------------------------------------
+                      Adjusted    ---------- Fraction of Time in Flow Class ---------- 
+                       /Actual         Up    Down  Sub   Sup   Up    Down  Norm  Inlet 
+  Conduit               Length    Dry  Dry   Dry   Crit  Crit  Crit  Crit  Ltd   Ctrl  
+  -------------------------------------------------------------------------------------
+  S-K1-0                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K1-1                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K1-2                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K2-0                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K2-1                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K2-2                  1.00   0.00  0.00  0.00  0.00  0.98  0.00  0.02  0.98  0.00
+  S-K3-0                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K3-1                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K3-2                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K4-0                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K4-1                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K4-2                  1.00   0.00  0.00  0.00  0.97  0.01  0.00  0.02  0.98  0.00
+  S-K5-0                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K5-1                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K5-2                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K6-0                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K6-1                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-K6-2                  1.00   0.00  0.00  0.00  0.00  0.97  0.00  0.03  0.97  0.00
+  S-C4-0                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-C4-1                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-C4-2                  1.00   0.00  0.00  0.00  0.00  0.97  0.00  0.03  0.97  0.00
+  S-C4-3                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-C4-4                  1.00   0.00  0.00  0.00  0.00  0.00  0.00  1.00  0.00  0.00
+  S-OUT                   1.00   0.00  0.00  0.00  0.00  0.99  0.00  0.00  0.00  0.00
+  
+  
+  *************************
+  Conduit Surcharge Summary
+  *************************
+  
+  No conduits were surcharged.
+  
+
+  Analysis begun on:  Thu Nov 26 07:59:45 2026
+  Analysis ended on:  Thu Nov 26 07:59:45 2026
+  Total elapsed time: < 1 sec

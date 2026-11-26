@@ -1,0 +1,20 @@
+{
+ "population": 1120.0,
+ "site_ha": 9.3,
+ "Q_outfall_design_Ls": 7.531,
+ "Q_outfall_swmm_Ls": 9.22,
+ "routing_continuity_error_pct": -0.12,
+ "sizes": {
+  "200 mm": 24
+ },
+ "drop_manholes": [],
+ "max_manhole_depth_m": 1.55,
+ "max_reach_length_m": 110.001,
+ "checks": {
+  "tau>=1": true,
+  "V<=5": true,
+  "y/D<=0.85": true,
+  "swmm y/D<=0.85": true,
+  "manholes<=120m": true
+ }
+}

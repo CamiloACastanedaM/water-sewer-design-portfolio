@@ -1,0 +1,7 @@
+data/dem/Copernicus_DSM_*.tif
+data/dem/_search_grid.npy
+__pycache__/
+*.out
+civil3d/*.dwt
+civil3d/*.bak
+civil3d/*.dwl*
